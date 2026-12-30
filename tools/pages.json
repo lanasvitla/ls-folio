@@ -1080,6 +1080,7 @@
     {
       "path": "index.html",
       "components": [
+        "word-rays",
         "icons",
         "site-header",
         "site-footer",
@@ -1383,6 +1384,7 @@
     {
       "path": "contacts.html",
       "components": [
+        "word-rays",
         "icons",
         "site-header",
         "contact-links"
@@ -1408,6 +1410,7 @@
     {
       "path": "en/contacts.html",
       "components": [
+        "word-rays",
         "icons",
         "site-header",
         "contact-links"
@@ -1736,6 +1739,7 @@
     {
       "path": "web.html",
       "components": [
+        "word-rays",
         "icons",
         "site-header",
         "role-switch",
@@ -2073,6 +2077,7 @@
     {
       "path": "en/index.html",
       "components": [
+        "word-rays",
         "icons",
         "site-header",
         "site-footer",
@@ -2630,6 +2635,7 @@
     {
       "path": "en/web.html",
       "components": [
+        "word-rays",
         "icons",
         "site-header",
         "role-switch",
@@ -2943,6 +2949,7 @@
     {
       "path": "uk/index.html",
       "components": [
+        "word-rays",
         "icons",
         "site-header",
         "site-footer",
@@ -3226,6 +3233,7 @@
     {
       "path": "uk/contacts.html",
       "components": [
+        "word-rays",
         "icons",
         "site-header",
         "contact-links"
@@ -3527,6 +3535,7 @@
     {
       "path": "uk/web.html",
       "components": [
+        "word-rays",
         "icons",
         "site-header",
         "role-switch",
